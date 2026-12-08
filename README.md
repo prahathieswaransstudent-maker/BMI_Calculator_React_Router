@@ -64,13 +64,30 @@ Create routing structure with react-router-dom:
 <li>Add styling using CSS or Tailwind.</li>
 
 ## PROGRAM
+The React application is implemented in `src/App.jsx` and `src/index.css`.
 
+- `/` provides the introductory home page.
+- `/bmi` provides the validated height and weight form.
+- `/result` calculates BMI from URL parameters and displays the health category.
+- React Router is used for navigation and invalid routes are redirected.
 
+### Run the application
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local address printed by Vite, usually `http://localhost:5173`.
 
 ## OUTPUT
+The application provides a responsive home page, a BMI entry form with validation, and a result page showing the calculated BMI, category, meter position, and entered measurements.
 
+![alt text](image.png)
 
+![alt text](image-1.png)
 
+![alt text](image-2.png)
 
 ## RESULT
 The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation in real-time using React state and event handling, and displays the BMI value along with the corresponding health category.
